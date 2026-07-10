@@ -11,8 +11,8 @@ int main()
 	vector<string> i_instructions;
 	vector<string> o_instructions;
 
-	ifstream ReadFile("i_instructions.asm");
-	ofstream WriteFile("o_instructions.txt");
+	ifstream ReadFile("i_instructions.asm");	//takes input from a file written in assembly language
+	ofstream WriteFile("o_instructions.txt");	//outputs the file into a .txt file
 
 	int i;
 
